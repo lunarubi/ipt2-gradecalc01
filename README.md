@@ -8,7 +8,7 @@ It computes a final grade (30% prelim, 30% midterm, 40% finals) and a PASSED/FAI
 
 ## Team
 
-Team description: Team Kimberly and Alona collaborating on ipt2-gradecalc using Git branches, pytest, and GitHub Actions.
+Team description: We are IT 316 partners building a clean Python grade calculator with automated GitHub CI workflows.
 
 | Role      | Name              | GitHub username |
 |-----------|-------------------|-----------------|
