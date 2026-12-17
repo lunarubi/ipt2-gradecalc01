@@ -5,7 +5,7 @@ from grades import compute_final_grade, remark
 
 
 def test_typical_scores():
-    assert compute_final_grade(80, 85, 90) == pytest.approx(850.5)
+    assert compute_final_grade(80, 85, 90) == pytest.approx(85.5)
 
 
 @pytest.mark.parametrize(
